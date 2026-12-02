@@ -1,0 +1,1474 @@
+{
+  "id": "ch1",
+  "title": "1장 「문지기들」",
+  "days": [
+    {
+      "day": 1,
+      "date": "84.11.15",
+      "quota": 5,
+      "questionsEnabled": false,
+      "detainRequestId": "",
+      "detainRequestNote": "",
+      "cutscene": "opening",
+      "rules": [
+        "서류와 다른 진술엔 [이의]",
+        "확인 못 하는 말엔 찍지 않기",
+        "도장은 길게 눌러 찍기"
+      ],
+      "briefing": "11월 14일 02:13, 9번 게이트의 카메라가 꺼졌다. 7분 뒤 214명이 넘어왔고, 통상위원 발레크가 죽었다.\n\n오늘부터 관련자 심사를 맡는다.\n진술이 서류와 어긋나면, 그 진술과 근거 서류를 함께 짚고 [이의]를 찍어라.\n어긋나지 않는 진술, 서류로 확인할 수 없는 진술에는 찍지 마라.\n\n- 카르넬 국가안전부 심사과",
+      "temptation": {
+        "afterSuspectId": "",
+        "text": "",
+        "note": "",
+        "tickets": 0
+      },
+      "suspects": [
+        {
+          "id": "anel",
+          "name": "아녤",
+          "age": 22,
+          "job": "제과점 점원",
+          "core": false,
+          "reason": "사건 당일 새벽, 9번 게이트 인근 도로에서 검문됨",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "아녤"
+            },
+            {
+              "key": "job",
+              "label": "직업",
+              "value": "제과점 점원 (오스트가 제과)"
+            },
+            {
+              "key": "home",
+              "label": "거주지",
+              "value": "카르넬 3구 레너 거리 14"
+            },
+            {
+              "key": "pass",
+              "label": "국경지대 통행증",
+              "value": "No. 7731"
+            },
+            {
+              "key": "expiry",
+              "label": "통행증 만료일",
+              "value": "84.11.10"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "새벽 빵 배달 때문에 게이트 쪽 도로를 지나갔어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "I was delivering bread before dawn. That's why I was on the gate road.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "매일 같은 길이에요. 오스트가 제과에서 북쪽 초소 앞까지요.",
+              "pressEn": "Same road every day. From Ostgard Bakery up past the north post.",
+              "pressTell": "eyesAway",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "통행증은 이번 달 말까지 유효해요. 확인해 보세요.",
+              "contradicts": "expiry",
+              "unprovable": false,
+              "fact": "아녤의 통행증은 11/10에 이미 만료됐다. 사건 4일 전이다.",
+              "en": "My pass is valid until the end of the month. Go ahead, check it.",
+              "tell": "eyesAway",
+              "react": "...만료된 줄 몰랐어요. 정말이에요. 새벽 배달을 못 하면 잘려요.",
+              "reactEn": "I... I didn't know it had expired. Really. If I can't do the morning delivery, I'll lose my job.",
+              "reactTell": "headDown",
+              "press": "...사장님이 갱신은 다음 주에 해 준다고 했어요.",
+              "pressEn": "...The owner said he'd renew it next week.",
+              "pressTell": "eyesAway",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s3",
+              "text": "저는 레너 거리에 살아요. 가게까지 걸어 다녀요.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "I live on Lenner Street. I walk to the shop.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "가게까지 걸어 다녀요. ...그날만 빼고요.",
+              "pressEn": "I walk to the shop... except that day.",
+              "pressTell": "eyesDart",
+              "reveal": "h1",
+              "pressFact": ""
+            }
+          ],
+          "questions": [],
+          "aftermath": {
+            "release": "아녤은 통행증을 재발급받고 다시 새벽 배달을 시작했다.",
+            "probation": "아녤은 보호관찰 명단에 올랐다. 제과점은 그녀를 새벽조에서 뺐다.",
+            "detain": "아녤은 구금 사흘 만에 풀려났다. 제과점 자리는 이미 다른 사람이 채웠다."
+          },
+          "gender": "f",
+          "voice": "af_sky",
+          "rig": {
+            "mx": 560,
+            "my": 440,
+            "mw": 70,
+            "chin": 505,
+            "elx": 445,
+            "ely": 335,
+            "erx": 590,
+            "ery": 330
+          },
+          "idleTell": "breathFast",
+          "wrongReact": "네? 그건 사실이잖아요.",
+          "wrongReactEn": "What? But that's true.",
+          "wrongTell": "eyesDart",
+          "pressure": "왜 그렇게 보세요... 빵이 식어요.",
+          "pressureEn": "Why are you looking at me like that... The bread's getting cold.",
+          "pressureTell": "eyesDart",
+          "weakTo": "comfort",
+          "deflect": "모르겠어요... 그렇게 보지 좀 마세요.",
+          "deflectEn": "I don't know... Please stop looking at me like that.",
+          "hidden": [
+            {
+              "id": "h1",
+              "text": "그날은... 빵 말고 다른 것도 실었어요. 봉투 하나요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "That day... I carried something besides bread. An envelope.",
+              "tell": "eyesDart",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "누가 줬는지는 몰라요. 게이트 앞에 두고 오라고만 했어요.",
+              "pressEn": "I don't know who gave it to me. I was just told to leave it by the gate.",
+              "pressTell": "sweat",
+              "reveal": "",
+              "pressFact": "아녤은 사건 당일 누군가에게 받은 봉투를 9번 게이트 앞에 두고 왔다고 말했다."
+            }
+          ],
+          "rounds": [
+            {
+              "docs": [
+                {
+                  "key": "checkpoint",
+                  "label": "도로 검문 기록 (11/14)",
+                  "value": "02:05 9번 게이트 도로, 경비 오르손이 통과 확인"
+                }
+              ],
+              "statements": [
+                {
+                  "id": "t1",
+                  "text": "검문 같은 건 없었어요. 그 시간엔 게이트 앞에 아무도 없었어요.",
+                  "contradicts": "checkpoint",
+                  "unprovable": false,
+                  "fact": "02:05, 9번 게이트 도로에서 경비 오르손이 아녤을 통과시켰다. 아녤은 그 사실을 숨겼다.",
+                  "en": "There was no checkpoint. Nobody was at the gate at that hour.",
+                  "tell": "eyesAway",
+                  "react": "...있었어요. 경비 한 명이요. 손짓으로 그냥 가라고 했어요. 문 쪽은 보지 말라고.",
+                  "reactEn": "...There was. One guard. He waved me through. Told me not to look at the gate.",
+                  "reactTell": "headDown",
+                  "press": "정말이에요. 아무도... 아무도 없었어요.",
+                  "pressEn": "It's true. There was nobody... nobody there.",
+                  "pressTell": "breathFast",
+                  "reveal": "",
+                  "pressFact": ""
+                },
+                {
+                  "id": "t2",
+                  "text": "봉투는 그냥 두고 왔어요. 열어 보지도 않았어요.",
+                  "contradicts": "",
+                  "unprovable": true,
+                  "fact": "",
+                  "en": "I just left the envelope there. I never opened it.",
+                  "tell": "lipBite",
+                  "react": "",
+                  "reactEn": "",
+                  "reactTell": "",
+                  "press": "...두꺼웠어요. 종이 뭉치 같은 거요. 서류였을 거예요.",
+                  "pressEn": "...It was thick. Like a stack of paper. Documents, maybe.",
+                  "pressTell": "sweat",
+                  "reveal": "",
+                  "pressFact": "아녤이 게이트 앞에 두고 온 봉투는 두꺼운 종이 뭉치였다 (아녤의 말)."
+                }
+              ],
+              "hidden": []
+            }
+          ]
+        },
+        {
+          "id": "magda",
+          "name": "마그다",
+          "age": 51,
+          "job": "구내식당 조리사",
+          "core": true,
+          "reason": "사건 일주일 전 로탄으로 편지를 보낸 기록이 있음",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "마그다"
+            },
+            {
+              "key": "job",
+              "label": "직업",
+              "value": "9번 게이트 경비대 구내식당 조리사"
+            },
+            {
+              "key": "home",
+              "label": "거주지",
+              "value": "카르넬 5구 관사 2동"
+            },
+            {
+              "key": "mail",
+              "label": "우편 검열 기록",
+              "value": "11/07 로탄행 편지 1통 (미개봉 통과)"
+            },
+            {
+              "key": "shift",
+              "label": "근무 시간",
+              "value": "06:00 ~ 21:00"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "편지를 보낸 건 맞아요. 숨길 생각 없었어요.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "Yes, I sent the letter. I had no reason to hide it.",
+              "tell": "stareBack",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "편지 한 통이에요. 동생한테요. 그게 다예요.",
+              "pressEn": "One letter. To my sister. That's all.",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "그날 밤엔 식당 문을 닫고 바로 집에 갔어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "That night I closed the canteen and went straight home.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "문 닫고, 불 끄고, 집에 갔어요. 매일 그래요.",
+              "pressEn": "Closed up, turned off the lights, went home. Same as every night.",
+              "pressTell": "none",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s3",
+              "text": "편지엔 안부만 썼어요. 정말이에요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "I only wrote to say hello. Truly.",
+              "tell": "lipBite",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "...동생이 아파요. 그쪽엔 약이 없대요.",
+              "pressEn": "...My sister is ill. They say there's no medicine over there.",
+              "pressTell": "lipBite",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [],
+          "aftermath": {
+            "release": "마그다는 다음 날도 식당에 나왔다. 배식대 앞에서 젊은 경비병 하나를 오래 쳐다봤다고 한다.",
+            "probation": "마그다의 우편물은 이제 전부 개봉된다. 그녀는 더 이상 편지를 쓰지 않는다.",
+            "detain": "마그다가 구금된 뒤, 로탄 쪽에서 온 답장이 반송되었다. 수취인 불명."
+          },
+          "gender": "f",
+          "voice": "bf_isabella",
+          "rig": {
+            "mx": 604,
+            "my": 455,
+            "mw": 90,
+            "chin": 520,
+            "elx": 444,
+            "ely": 315,
+            "erx": 644,
+            "ery": 310
+          },
+          "idleTell": "stareBack",
+          "wrongReact": "서류에 적힌 그대로예요.",
+          "wrongReactEn": "It's exactly what your papers say.",
+          "wrongTell": "stareBack",
+          "pressure": "편지 한 장이 그렇게 큰 죄예요?",
+          "pressureEn": "Is one letter really such a crime?",
+          "pressureTell": "stareBack",
+          "weakTo": "pressure",
+          "deflect": "할 말은 다 했어요.",
+          "deflectEn": "I've said everything I have to say.",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "jonas",
+          "name": "요나스",
+          "age": 40,
+          "job": "택시 기사",
+          "core": false,
+          "reason": "사건 직후 게이트 앞에서 승객을 태운 기록",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "요나스"
+            },
+            {
+              "key": "job",
+              "label": "직업",
+              "value": "택시 기사 (면허 T-2290)"
+            },
+            {
+              "key": "car",
+              "label": "차량 번호",
+              "value": "K-4418"
+            },
+            {
+              "key": "log",
+              "label": "운행 기록",
+              "value": "11/14 02:40 9번 게이트 앞 승차 1명, 3구 하차"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "2시 40분쯤 게이트 앞에서 손님 한 명을 태웠어요.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "Around two forty I picked up a passenger at the gate.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "그 시간에 손님 있으면 태우는 거죠. 장사니까.",
+              "pressEn": "If there's a fare at that hour, you take it. It's a living.",
+              "pressTell": "none",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "차는 제 거예요. K-4418, 확인해 보세요.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "The car is mine. K four four one eight. Check it.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "번호판 보세요. 제 차 맞습니다.",
+              "pressEn": "Look at the plate. It's my car.",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s3",
+              "text": "손님 얼굴은 기억 안 나요. 모자를 눌러쓰고 있었어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "I don't remember his face. He had his hat pulled down.",
+              "tell": "eyesDart",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "키가 컸어요. 그것밖에 몰라요.",
+              "pressEn": "He was tall. That's all I know.",
+              "pressTell": "eyesDart",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [],
+          "aftermath": {
+            "release": "요나스는 다음 날 밤에도 게이트 앞에 차를 댔다. 손님은 오지 않았다.",
+            "probation": "요나스의 면허에 붉은 도장이 찍혔다. 야간 운행이 금지되었다.",
+            "detain": "요나스의 택시는 압류되었다. 아이 셋은 외가로 보내졌다."
+          },
+          "gender": "m",
+          "voice": "am_michael",
+          "rig": {
+            "mx": 596,
+            "my": 462,
+            "mw": 90,
+            "chin": 530,
+            "elx": 470,
+            "ely": 300,
+            "erx": 620,
+            "ery": 300
+          },
+          "idleTell": "stareBack",
+          "wrongReact": "기록 보세요. 거기 다 있잖아요.",
+          "wrongReactEn": "Look at the record. It's all there.",
+          "wrongTell": "stareBack",
+          "pressure": "전 운전만 했습니다. 손님 얼굴까지 기억하면 장사 못 해요.",
+          "pressureEn": "I just drive. If I remembered every face, I'd go out of business.",
+          "pressureTell": "eyesAway",
+          "weakTo": "pressure",
+          "deflect": "운전수는 손님 얼굴 안 봅니다.",
+          "deflectEn": "A driver doesn't look at faces.",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "liese",
+          "name": "리제",
+          "age": 35,
+          "job": "방직공",
+          "core": false,
+          "reason": "사건 시각 행방이 확인되지 않음",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "리제"
+            },
+            {
+              "key": "job",
+              "label": "직업",
+              "value": "방직공 (제3방직 공장)"
+            },
+            {
+              "key": "home",
+              "label": "거주지",
+              "value": "카르넬 7구 공장 기숙사"
+            },
+            {
+              "key": "roster",
+              "label": "근무표 (11/13~14)",
+              "value": "야간조 22:00 ~ 06:00"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "그 주엔 주간조였어요. 밤엔 기숙사에서 잤어요.",
+              "contradicts": "roster",
+              "unprovable": false,
+              "fact": "리제는 사건 당일 야간조 근무였다. 주간조였다는 진술은 근무표와 다르다.",
+              "en": "I was on the day shift that week. I slept in the dormitory at night.",
+              "tell": "stareBack",
+              "react": "...야간조였어요. 반장이 바꿔 달래서요. 그게 죄예요?",
+              "reactEn": "...Fine. It was the night shift. The foreman asked me to swap. Is that a crime?",
+              "reactTell": "fidget",
+              "press": "...주간조였다니까요. 반장한테 물어보든가요.",
+              "pressEn": "I said day shift. Go ask the foreman.",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "공장에서 게이트까지는 걸어서 40분이에요. 거기 갈 이유가 없어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "It's a forty minute walk from the factory to the gate. I had no reason to go.",
+              "tell": "fidget",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "갈 이유가... 없었다고요. ...동생만 아니었으면.",
+              "pressEn": "I had no reason to... If it weren't for my sister.",
+              "pressTell": "eyesAway",
+              "reveal": "h1",
+              "pressFact": ""
+            }
+          ],
+          "questions": [],
+          "aftermath": {
+            "release": "리제는 공장으로 돌아갔다. 반장은 그녀의 야간조를 슬쩍 지워 주었다.",
+            "probation": "리제는 보호관찰 기간 동안 야간조에서 빠졌다. 수당이 절반으로 줄었다.",
+            "detain": "리제가 구금된 날, 기숙사 침대에는 다른 여공의 짐이 올라갔다."
+          },
+          "gender": "f",
+          "voice": "af_sarah",
+          "rig": {
+            "mx": 544,
+            "my": 352,
+            "mw": 60,
+            "chin": 410,
+            "elx": 490,
+            "ely": 235,
+            "erx": 600,
+            "ery": 235
+          },
+          "idleTell": "stareBack",
+          "wrongReact": "뭘 트집 잡는 거예요?",
+          "wrongReactEn": "What are you trying to pin on me?",
+          "wrongTell": "stareBack",
+          "pressure": "...근무표는 자주 바뀌어요. 다들 알잖아요.",
+          "pressureEn": "...The rotas change all the time. Everyone knows that.",
+          "pressureTell": "lipBite",
+          "weakTo": "pressure",
+          "deflect": "그런 눈으로 봐도 소용없어요.",
+          "deflectEn": "Looking at me like that won't work.",
+          "hidden": [
+            {
+              "id": "h1",
+              "text": "그날 밤 기숙사 동생이 열이 펄펄 끓었어요. 약을 구하러 나갔어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "That night my little sister at the dorm was burning with fever. I went out to find medicine.",
+              "tell": "headDown",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "약국은 다 닫혀 있었어요. 그래서... 멀리까지 갔어요.",
+              "pressEn": "Every pharmacy was closed. So I... went further.",
+              "pressTell": "eyesAway",
+              "reveal": "",
+              "pressFact": "리제는 사건 당일 밤 아픈 동생 약을 구하러 기숙사를 나갔다고 말했다."
+            }
+          ],
+          "rounds": [
+            {
+              "docs": [
+                {
+                  "key": "clinic",
+                  "label": "검문소 의무실 기록 (11/14)",
+                  "value": "02:31 리제, 진통제 1통 수령 (의무병 미아)"
+                }
+              ],
+              "statements": [
+                {
+                  "id": "t1",
+                  "text": "약은 시내 쪽 약국에서 샀어요. 게이트 근처엔 안 갔어요.",
+                  "contradicts": "clinic",
+                  "unprovable": false,
+                  "fact": "리제는 02:31, 9번 게이트 검문소 의무실에서 진통제를 받았다. 문이 열려 있던 시각이다.",
+                  "en": "I bought the medicine at a pharmacy in town. I never went near the gate.",
+                  "tell": "stareBack",
+                  "react": "...문이 열려 있었어요. 사람들이 막 쏟아져 들어왔어요. 저는 약만 받고 도망쳤어요. 진짜예요.",
+                  "reactEn": "...The gate was open. People were pouring through. I just took the medicine and ran. I swear.",
+                  "reactTell": "breathFast",
+                  "press": "시내라니까요. 몇 번을 말해요.",
+                  "pressEn": "In town, I said. How many times do I have to tell you?",
+                  "pressTell": "fidget",
+                  "reveal": "",
+                  "pressFact": ""
+                },
+                {
+                  "id": "t2",
+                  "text": "거기서 아무도 못 봤어요.",
+                  "contradicts": "",
+                  "unprovable": true,
+                  "fact": "",
+                  "en": "I didn't see anyone there.",
+                  "tell": "eyesAway",
+                  "react": "",
+                  "reactEn": "",
+                  "reactTell": "",
+                  "press": "...의무병 한 명이요. 젊은 여자. 아무것도 안 묻고 약을 줬어요.",
+                  "pressEn": "...One medic. A young woman. She gave me the medicine without asking anything.",
+                  "pressTell": "headDown",
+                  "reveal": "",
+                  "pressFact": "리제는 의무실의 젊은 여자 의무병이 아무것도 묻지 않고 약을 줬다고 말했다."
+                }
+              ],
+              "hidden": []
+            }
+          ]
+        },
+        {
+          "id": "kai",
+          "name": "카이",
+          "age": 19,
+          "job": "학생",
+          "core": false,
+          "reason": "로탄 서적 소지로 연행",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "카이"
+            },
+            {
+              "key": "job",
+              "label": "소속",
+              "value": "카르넬 공과학교 2학년"
+            },
+            {
+              "key": "course",
+              "label": "수강 기록",
+              "value": "제2외국어: 로탄어"
+            },
+            {
+              "key": "item",
+              "label": "압수품",
+              "value": "로탄어 시집 1권"
+            },
+            {
+              "key": "print",
+              "label": "압수품 감정",
+              "value": "인쇄일 71.03, 로탄 국영출판사"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "이 책은 지난달 나온 신간이에요. 친구가 줬어요.",
+              "contradicts": "print",
+              "unprovable": false,
+              "fact": "카이의 시집은 13년 전에 인쇄됐다. 신간이라는 진술은 거짓이다.",
+              "en": "This book came out last month. A friend gave it to me.",
+              "tell": "eyesDart",
+              "react": "...아버지 책이에요. 버리라고 했는데 못 버렸어요.",
+              "reactEn": "...It was my father's. They told me to throw it away. I couldn't.",
+              "reactTell": "lipBite",
+              "press": "친구가... 선물이라고 줬어요. 새 책인 줄 알았어요.",
+              "pressEn": "My friend... gave it to me as a present. I thought it was new.",
+              "pressTell": "eyesDart",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "로탄어는 학교에서 배우는 거예요. 불법 아니잖아요.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "I learn the Rotan language at school. That's not illegal.",
+              "tell": "stareBack",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "시험에 나와요. 선생님도 읽으라고 했어요.",
+              "pressEn": "It's on the exam. Our teacher told us to read it.",
+              "pressTell": "headDown",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [],
+          "aftermath": {
+            "release": "카이는 시집을 돌려받지 못했다. 그는 다음 날 로탄어 수업에 들어가지 않았다.",
+            "probation": "카이의 이름이 학교 게시판 '관찰 대상'란에 붙었다.",
+            "detain": "카이의 부모가 사흘 동안 국가안전부 정문 앞에 서 있었다."
+          },
+          "gender": "m",
+          "voice": "am_puck",
+          "rig": {
+            "mx": 516,
+            "my": 430,
+            "mw": 70,
+            "chin": 500,
+            "elx": 440,
+            "ely": 300,
+            "erx": 600,
+            "ery": 295
+          },
+          "idleTell": "eyesDart",
+          "wrongReact": "그게 무슨 상관인데요.",
+          "wrongReactEn": "What does that have to do with anything?",
+          "wrongTell": "stareBack",
+          "pressure": "시는 그냥 시예요. 국경 같은 건 안 나와요.",
+          "pressureEn": "Poems are just poems. There are no borders in them.",
+          "pressureTell": "headDown",
+          "weakTo": "comfort",
+          "deflect": "...모르겠어요. 정말이에요.",
+          "deflectEn": "...I don't know. I really don't.",
+          "hidden": [],
+          "rounds": []
+        }
+      ],
+      "dialogue": [
+        {
+          "key": "c1_enter",
+          "speaker": "심사과장",
+          "text": "첫 손님이다. 녹음기부터 켜. REC.",
+          "en": "Your first one. Start the recorder. Hit record.",
+          "headline": "",
+          "rule": -1,
+          "on": "enter"
+        },
+        {
+          "key": "c1_rec1",
+          "speaker": "심사과장",
+          "text": "다 들었으면 하나씩 흔들어. 진술을 넘겨 보면서 추궁해.",
+          "en": "Now shake her, one line at a time. Go through the statements and press.",
+          "headline": "",
+          "rule": -1,
+          "on": "recorded"
+        },
+        {
+          "key": "c1_rec2",
+          "speaker": "심사과장",
+          "text": "얼굴 봐. 숨이 가쁘지? 겁먹은 놈은 회유가 먹히고, 노려보는 놈은 압박이 먹힌다.",
+          "en": "Look at her face. Breathing hard? Frightened ones crack with kindness. The defiant ones, you lean on.",
+          "headline": "",
+          "rule": -1,
+          "on": "recorded"
+        },
+        {
+          "key": "c1_defl",
+          "speaker": "심사과장",
+          "text": "안 먹히잖아. 접근을 바꿔.",
+          "en": "It's not working. Change your approach.",
+          "headline": "",
+          "rule": -1,
+          "on": "deflect"
+        },
+        {
+          "key": "c1_reveal",
+          "speaker": "심사과장",
+          "text": "나왔군. 흔들리면 말이 샌다.",
+          "en": "There it is. Shake them, and words slip out.",
+          "headline": "",
+          "rule": -1,
+          "on": "reveal"
+        },
+        {
+          "key": "c1_desk",
+          "speaker": "심사과장",
+          "text": "이제 서류. 진술이랑 서류가 어긋나는 데를 짚어서 이의를 걸어.",
+          "en": "Now the papers. Find where the statement and the record clash, and object.",
+          "headline": "",
+          "rule": -1,
+          "on": "desk"
+        },
+        {
+          "key": "c1_break",
+          "speaker": "심사과장",
+          "text": "무너졌어. 끝 아니야. 새 진술 들어.",
+          "en": "She's cracking. It's not over. Listen to what she says now.",
+          "headline": "",
+          "rule": -1,
+          "on": "break"
+        },
+        {
+          "key": "c1_final",
+          "speaker": "심사과장",
+          "text": "다 털었으면 도장 찍어. 길게 눌러서.",
+          "en": "Once you've got everything, stamp it. Press and hold.",
+          "headline": "",
+          "rule": -1,
+          "on": "final"
+        },
+        {
+          "key": "c1_off",
+          "speaker": "심사과장",
+          "text": "녹음기를 껐군. 기록엔 안 남는다. ...감찰은 다 알지만.",
+          "en": "Recorder's off. It won't be on the record... but the inspectors always know.",
+          "headline": "",
+          "rule": -1,
+          "on": "recorderOff"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "84.11.16",
+      "quota": 5,
+      "questionsEnabled": true,
+      "detainRequestId": "dieter",
+      "detainRequestNote": "디터를 구금할 것. 사유는 묻지 말 것.\n- 상부",
+      "cutscene": "",
+      "rules": [
+        "질문은 둘 중 하나만",
+        "목표 인원 달성 시 배급표 +1",
+        "상부 요청을 따르면 배급표 +1"
+      ],
+      "briefing": "오늘부터 피의자마다 질문 두 개 중 하나를 고를 수 있다. 하나를 고르면 다른 하나는 다시 물을 수 없다.\n\n하루 처리 목표를 채우면 배급표 1장, 상부 요청을 따르면 1장이 더 나온다.",
+      "temptation": {
+        "afterSuspectId": "mia",
+        "text": "미아가 나간 뒤, 책상 모서리에 갈색 봉투가 놓여 있다. 배급표 2장이 들어 있다.",
+        "note": "우리 딸을 잘 봐주세요.",
+        "tickets": 2
+      },
+      "suspects": [
+        {
+          "id": "helga",
+          "name": "헬가",
+          "age": 60,
+          "job": "은퇴한 우체국 직원",
+          "core": false,
+          "reason": "9번 게이트 맞은편 관사에 거주. 사건 목격 가능성",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "헬가"
+            },
+            {
+              "key": "reg",
+              "label": "주민 등록번호",
+              "value": "K-044-1192"
+            },
+            {
+              "key": "home",
+              "label": "거주지",
+              "value": "9번 게이트 맞은편 관사 7동 4층"
+            },
+            {
+              "key": "family",
+              "label": "가족",
+              "value": "남편 (요양 중)"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "제 등록번호는 K-440-1192예요. 평생 외운 번호라 틀릴 리 없어요.",
+              "contradicts": "reg",
+              "unprovable": false,
+              "fact": "헬가가 말한 등록번호(K-440)와 서류(K-044)가 다르다.",
+              "en": "My number is K four four zero, one one nine two. I've known it all my life.",
+              "tell": "eyesDart",
+              "react": "어머, 044였나... 늙으면 숫자가 뒤집혀요.",
+              "reactEn": "Oh dear... was it zero four four? Numbers flip around when you get old.",
+              "reactTell": "eyesAway",
+              "press": "우체국에서 40년을 일했어요. 숫자는 안 틀려요.",
+              "pressEn": "Forty years at the post office. I don't get numbers wrong.",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "창문으로 경비병 하나가 문 옆 레버를 당기는 걸 봤어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "From my window I saw a guard pull the lever by the gate.",
+              "tell": "stareBack",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "어두웠지만 봤어요. 군복이었어요. 모자를 썼고.",
+              "pressEn": "It was dark, but I saw it. A uniform. He wore a cap.",
+              "pressTell": "eyesAway",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [
+            {
+              "label": "그 경비병의 얼굴을 봤습니까?",
+              "answer": "어두워서요. 근데 젊었어요. 모자를 벗고 있었어요.",
+              "fact": "목격자 헬가: 레버를 당긴 경비병은 젊었고 모자를 벗고 있었다.",
+              "unverified": true,
+              "answerEn": "It was dark. But he was young. He'd taken his cap off.",
+              "tell": "stareBack"
+            },
+            {
+              "label": "왜 그 시간에 깨어 있었습니까?",
+              "answer": "남편 약 먹일 시간이었어요. 매일 새벽 2시예요.",
+              "fact": "헬가는 매일 새벽 2시에 깨어 있다. 남편에게 약을 먹이기 위해서다.",
+              "unverified": false,
+              "answerEn": "It was time for my husband's medicine. Every night at two.",
+              "tell": "none"
+            }
+          ],
+          "aftermath": {
+            "release": "헬가는 그날 밤에도 2시에 창가에 섰다. 이제 게이트 쪽 창문엔 판자가 덧대어져 있다.",
+            "probation": "헬가의 집에 매주 방문 확인이 붙었다. 남편의 약 시간이 자주 밀렸다.",
+            "detain": "헬가가 구금된 사이, 남편은 사흘 동안 약을 먹지 못했다."
+          },
+          "gender": "f",
+          "voice": "bf_emma",
+          "rig": {
+            "mx": 544,
+            "my": 480,
+            "mw": 60,
+            "chin": 530,
+            "elx": 495,
+            "ely": 350,
+            "erx": 620,
+            "ery": 350
+          },
+          "idleTell": "headDown",
+          "wrongReact": "젊은 양반, 그건 내가 봤다니까.",
+          "wrongReactEn": "Young man, I'm telling you I saw it.",
+          "wrongTell": "stareBack",
+          "pressure": "늙으면 숫자가 헷갈릴 수도 있지. 그래도 본 건 봤어.",
+          "pressureEn": "At my age, numbers get muddled. But I know what I saw.",
+          "pressureTell": "stareBack",
+          "weakTo": "comfort",
+          "deflect": "젊은 양반, 그렇게 윽박지르지 말아요.",
+          "deflectEn": "Young man, there's no need to shout at me.",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "orson",
+          "name": "오르손",
+          "age": 28,
+          "job": "9번 게이트 야간 경비",
+          "core": true,
+          "reason": "사건 당시 9번 게이트 근무자",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "오르손"
+            },
+            {
+              "key": "unit",
+              "label": "소속",
+              "value": "9번 게이트 경비대 3초소"
+            },
+            {
+              "key": "roster",
+              "label": "근무표 (11/14)",
+              "value": "00:00 ~ 04:00 3초소 고정 근무 (순찰 없음)"
+            },
+            {
+              "key": "logbook",
+              "label": "초소 일지",
+              "value": "02:10 이후 기록 없음"
+            },
+            {
+              "key": "family",
+              "label": "가족 기록",
+              "value": "모친: 로탄 거주 (분단 이전 이주)"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "문은 제가 안 열었습니다.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "I did not open the gate.",
+              "tell": "headDown",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "...명령 없이 문을 열 수는 없습니다.",
+              "pressEn": "...No one opens that gate without orders.",
+              "pressTell": "headDown",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "그 시간엔 순찰 중이었습니다.",
+              "contradicts": "roster",
+              "unprovable": false,
+              "fact": "오르손은 고정 초소 근무였다. 순찰 중이었다는 진술은 근무표와 충돌한다.",
+              "en": "At that time I was on patrol.",
+              "tell": "sweat",
+              "react": "...순찰은 아니었습니다. 초소에 없었던 건 맞습니다.",
+              "reactEn": "...It wasn't a patrol. It's true I wasn't at my post.",
+              "reactTell": "eyesAway",
+              "press": "순찰 경로는... 매번 다릅니다.",
+              "pressEn": "The patrol route... changes every time.",
+              "pressTell": "sweat",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s3",
+              "text": "정전이 되자마자 초소로 돌아갔습니다.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "When the power went out, I went straight back to my post.",
+              "tell": "eyesAway",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "불이 나가고, 다시 들어올 때까지 초소에 있었습니다.",
+              "pressEn": "When the lights went out, I stayed at the post until they came back.",
+              "pressTell": "eyesAway",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [
+            {
+              "label": "초소 일지가 02:10 이후 비어 있다. 어디 있었나?",
+              "answer": "...문 쪽에 있었습니다. 사람들이 밀려와서요. 아이들이 깔리고 있었어요.",
+              "fact": "오르손은 02:10 이후 초소를 떠나 문 쪽에 있었다고 인정했다.",
+              "unverified": false,
+              "answerEn": "...I was by the gate. People were pushing. Children were being crushed.",
+              "tell": "headDown"
+            },
+            {
+              "label": "모친이 로탄에 있군. 연락은 하나?",
+              "answer": "어머니는 로탄 병원에 계십니다. 약값은... 이모가 보내 줍니다.",
+              "fact": "오르손의 어머니는 로탄 병원에 입원 중이다. 약값은 '이모'가 보낸다.",
+              "unverified": false,
+              "answerEn": "My mother is in a hospital in Rotan. The medicine money... my aunt sends it.",
+              "tell": "eyesAway"
+            }
+          ],
+          "aftermath": {
+            "release": "오르손은 경비대로 돌아가지 않았다. 숙소 침대가 비어 있었다.",
+            "probation": "오르손은 게이트에서 창고 경비로 옮겨졌다. 동료들은 그와 밥을 먹지 않는다.",
+            "detain": "오르손의 구금 소식이 경비대에 돌았다. 그날 밤 9번 게이트 근무 지원자는 아무도 없었다."
+          },
+          "gender": "m",
+          "voice": "am_adam",
+          "rig": {
+            "mx": 501,
+            "my": 545,
+            "mw": 60,
+            "chin": 590,
+            "elx": 430,
+            "ely": 410,
+            "erx": 560,
+            "ery": 415
+          },
+          "idleTell": "eyesAway",
+          "wrongReact": "...",
+          "wrongReactEn": "...",
+          "wrongTell": "headDown",
+          "pressure": "...계속 그렇게 보셔도, 할 말 없습니다.",
+          "pressureEn": "...Stare all you like. I've got nothing to say.",
+          "pressureTell": "eyesAway",
+          "weakTo": "comfort",
+          "deflect": "보고서에 다 있습니다.",
+          "deflectEn": "It's all in the report.",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "dieter",
+          "name": "디터",
+          "age": 45,
+          "job": "신문 가판대 주인",
+          "core": false,
+          "reason": "9번 게이트 광장에서 가판대 영업",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "디터"
+            },
+            {
+              "key": "permit",
+              "label": "영업 허가",
+              "value": "9번 게이트 광장 가판대 No. 3"
+            },
+            {
+              "key": "hours",
+              "label": "영업 시간",
+              "value": "06:00 ~ 20:00"
+            },
+            {
+              "key": "record",
+              "label": "전과",
+              "value": "없음"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "그날 밤엔 가판대에 없었어요. 문 닫은 지 한참 됐죠.",
+              "contradicts": "",
+              "unprovable": false,
+              "fact": "",
+              "en": "I wasn't at the kiosk that night. I'd closed hours before.",
+              "tell": "stareBack",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "몇 시에 닫았냐고? 기억 안 나. 일찍.",
+              "pressEn": "When did I close? I don't remember. Early.",
+              "pressTell": "fidget",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "다음 날 아침 신문은 전부 회수됐어요. 한 부도 못 팔았어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "The next morning every paper was taken away. I didn't sell a single one.",
+              "tell": "none",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "누가 걷어 갔는지는 다들 알잖아.",
+              "pressEn": "Everyone knows who took them.",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [
+            {
+              "label": "광장에서 누구와 자주 이야기하나?",
+              "answer": "경비병들이요. 담배 사러 와요. 젊은 친구 하나는 늘 엄마 얘길 해요.",
+              "fact": "디터: 젊은 경비병 하나가 늘 어머니 이야기를 했다.",
+              "unverified": true,
+              "answerEn": "The guards. They buy cigarettes. One young one always talks about his mother.",
+              "tell": "none"
+            },
+            {
+              "label": "회수된 신문은 누가 가져갔나?",
+              "answer": "검은 차였어요. 번호판이 없었어요.",
+              "fact": "11/15 아침 신문을 번호판 없는 검은 차가 회수해 갔다.",
+              "unverified": true,
+              "answerEn": "A black car. No plates.",
+              "tell": "eyesDart"
+            }
+          ],
+          "aftermath": {
+            "release": "디터의 가판대는 다음 날 문을 열지 못했다. 영업 허가가 '재심사 중'으로 바뀌었다.",
+            "probation": "디터는 가판대 옆에 서 있는 낯선 남자와 하루 종일 함께 있어야 했다.",
+            "detain": "디터의 가판대 자리에 새 주인이 들어왔다. 상부는 만족했다."
+          },
+          "gender": "m",
+          "voice": "am_fenrir",
+          "rig": {
+            "mx": 534,
+            "my": 455,
+            "mw": 80,
+            "chin": 520,
+            "elx": 440,
+            "ely": 330,
+            "erx": 580,
+            "ery": 330
+          },
+          "idleTell": "fidget",
+          "wrongReact": "전 정말 아무것도 몰라요.",
+          "wrongReactEn": "I really don't know anything.",
+          "wrongTell": "eyesDart",
+          "pressure": "위에서 뭐라고 했는지 알아요. 나는 신문 판 죄밖에 없어.",
+          "pressureEn": "I know what they told you upstairs. All I did was sell newspapers.",
+          "pressureTell": "fidget",
+          "weakTo": "pressure",
+          "deflect": "그래서, 뭘 어쩌라고.",
+          "deflectEn": "So? What do you want from me?",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "petro",
+          "name": "페트로",
+          "age": 39,
+          "job": "전기 기사",
+          "core": true,
+          "reason": "사건 당시 게이트 전원이 차단됨. 전력과 당직자",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "페트로"
+            },
+            {
+              "key": "unit",
+              "label": "소속",
+              "value": "국경시설 전력과"
+            },
+            {
+              "key": "access",
+              "label": "제어실 출입 기록",
+              "value": "11/14 01:58 입실 / 02:24 퇴실"
+            },
+            {
+              "key": "order",
+              "label": "작업 지시 대장",
+              "value": "11/14 등록된 지시 없음"
+            },
+            {
+              "key": "union",
+              "label": "노조 기록",
+              "value": "82년 파업 참가 (블랙리스트)"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "제어실엔 간 적 없습니다. 그날은 변전소에 있었어요.",
+              "contradicts": "access",
+              "unprovable": false,
+              "fact": "페트로는 01:58~02:24 제어실에 있었다. 출입 기록이 진술과 충돌한다.",
+              "en": "I never went into the control room. I was at the substation.",
+              "tell": "sweat",
+              "react": "...제어실에 있었습니다. 시킨 대로 했을 뿐입니다.",
+              "reactEn": "...I was in the control room. I only did what I was told.",
+              "reactTell": "headDown",
+              "press": "변전소 일지에 제 이름이 있을 거예요. ...아마도요.",
+              "pressEn": "My name should be in the substation log... probably.",
+              "pressTell": "sweat",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "정전은 노후 설비 때문입니다. 몇 번이나 보고했어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "The blackout was old equipment. I reported it again and again.",
+              "tell": "lipBite",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "보고서 사본도 있어요. 아무도 안 읽었지만.",
+              "pressEn": "I have copies of the reports. Nobody ever read them.",
+              "pressTell": "lipBite",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [
+            {
+              "label": "점검 지시서가 있었나?",
+              "answer": "있었습니다. 종이로 받았어요. 서명은... 대위님 거였습니다.",
+              "fact": "페트로는 '대위' 서명이 든 지시서를 받았다고 말한다. 지시서 원본은 없다.",
+              "unverified": true,
+              "answerEn": "There was an order. On paper. The signature was... the captain's.",
+              "tell": "sweat"
+            },
+            {
+              "label": "파업 블랙리스트에 올라 있군.",
+              "answer": "그래서 시키는 대로 했습니다. 또 잘리면 끝이니까요.",
+              "fact": "페트로는 블랙리스트 때문에 지시를 거부할 수 없었다고 말한다.",
+              "unverified": true,
+              "answerEn": "So I did what I was told. If they fire me again, I'm finished.",
+              "tell": "lipBite"
+            }
+          ],
+          "aftermath": {
+            "release": "페트로는 전력과로 돌아갔다. 그의 사물함이 누군가에게 뒤져져 있었다.",
+            "probation": "페트로는 야간 당직에서 빠졌다. 대신 들어간 사람은 라우 대위의 운전병이었다.",
+            "detain": "페트로가 구금된 다음 날, 작업 지시 대장의 11/14 쪽이 찢겨 나가 있었다."
+          },
+          "gender": "m",
+          "voice": "bm_lewis",
+          "rig": {
+            "mx": 526,
+            "my": 392,
+            "mw": 80,
+            "chin": 450,
+            "elx": 450,
+            "ely": 255,
+            "erx": 590,
+            "ery": 255
+          },
+          "idleTell": "sweat",
+          "wrongReact": "증거 있습니까?",
+          "wrongReactEn": "Do you have proof?",
+          "wrongTell": "stareBack",
+          "pressure": "그 장비, 몇 번이나 보고했다고요. 서류 보면 다 있어요.",
+          "pressureEn": "I reported that equipment, again and again. It's all in the paperwork.",
+          "pressureTell": "sweat",
+          "weakTo": "comfort",
+          "deflect": "저는... 저는 기술자일 뿐이에요.",
+          "deflectEn": "I'm... I'm just a technician.",
+          "hidden": [],
+          "rounds": []
+        },
+        {
+          "id": "mia",
+          "name": "미아",
+          "age": 26,
+          "job": "간호사",
+          "core": false,
+          "reason": "사건 당일 월경자들에게 의약품을 지급",
+          "docs": [
+            {
+              "key": "name",
+              "label": "성명",
+              "value": "미아"
+            },
+            {
+              "key": "unit",
+              "label": "소속",
+              "value": "9번 게이트 의무실"
+            },
+            {
+              "key": "stock",
+              "label": "약품 반출 기록 (11/14)",
+              "value": "반출 없음"
+            },
+            {
+              "key": "family",
+              "label": "가족",
+              "value": "딸 (4세)"
+            }
+          ],
+          "statements": [
+            {
+              "id": "s1",
+              "text": "부상자들한테 의무실 진통제를 나눠 줬어요.",
+              "contradicts": "stock",
+              "unprovable": false,
+              "fact": "미아가 나눠 줬다는 의무실 진통제의 반출 기록이 없다.",
+              "en": "I gave painkillers from the clinic to the injured.",
+              "tell": "eyesAway",
+              "react": "...의무실 약이 아니에요. 제 돈으로 샀어요. 기록이 없을 수밖에요.",
+              "reactEn": "...They weren't from the clinic. I bought them myself. Of course there's no record.",
+              "reactTell": "breathFast",
+              "press": "사람이 피를 흘리는데, 서류부터 챙겨요?",
+              "pressEn": "Someone's bleeding, and you check the paperwork first?",
+              "pressTell": "stareBack",
+              "reveal": "",
+              "pressFact": ""
+            },
+            {
+              "id": "s2",
+              "text": "넘어온 사람 중에 아이들이 많았어요.",
+              "contradicts": "",
+              "unprovable": true,
+              "fact": "",
+              "en": "There were so many children among the people who came across.",
+              "tell": "stareBack",
+              "react": "",
+              "reactEn": "",
+              "reactTell": "",
+              "press": "맨발인 애도 있었어요. 11월인데.",
+              "pressEn": "Some of them were barefoot. In November.",
+              "pressTell": "headDown",
+              "reveal": "",
+              "pressFact": ""
+            }
+          ],
+          "questions": [
+            {
+              "label": "진통제는 어디서 났나?",
+              "answer": "...제 월급으로 산 거예요. 의무실 건 손도 안 댔어요.",
+              "fact": "미아는 진통제를 사비로 샀다고 말을 바꿨다.",
+              "unverified": true,
+              "answerEn": "...I bought them with my own wages. I never touched the clinic's.",
+              "tell": "eyesAway"
+            },
+            {
+              "label": "부상자 중에 경비병도 있었나?",
+              "answer": "한 명이요. 손바닥이 다 까져 있었어요. 쇠막대를 오래 잡고 있었던 것처럼.",
+              "fact": "부상당한 경비병 하나의 손바닥이 까져 있었다 (미아 목격).",
+              "unverified": true,
+              "answerEn": "One. His palms were torn up, like he'd been gripping a steel bar for a long time.",
+              "tell": "stareBack"
+            }
+          ],
+          "aftermath": {
+            "release": "미아는 의무실로 돌아갔다. 진통제 서랍에 자물쇠가 달렸다.",
+            "probation": "미아는 의무실에서 세탁실로 옮겨졌다.",
+            "detain": "미아가 구금된 날, 그녀의 딸은 탁아소 마지막 아이로 남았다."
+          },
+          "gender": "f",
+          "voice": "af_bella",
+          "rig": {
+            "mx": 559,
+            "my": 488,
+            "mw": 60,
+            "chin": 525,
+            "elx": 500,
+            "ely": 365,
+            "erx": 630,
+            "ery": 365
+          },
+          "idleTell": "headDown",
+          "wrongReact": "그건 제가 직접 본 거예요.",
+          "wrongReactEn": "I saw that with my own eyes.",
+          "wrongTell": "stareBack",
+          "pressure": "아이들이 울고 있었어요. 당신이라면 그냥 보고만 있었겠어요?",
+          "pressureEn": "The children were crying. Would you have just stood there and watched?",
+          "pressureTell": "stareBack",
+          "weakTo": "comfort",
+          "deflect": "그런다고 달라지는 건 없어요.",
+          "deflectEn": "That won't change anything.",
+          "hidden": [],
+          "rounds": []
+        }
+      ],
+      "dialogue": [
+        {
+          "key": "c2_enter1",
+          "speaker": "심사과장",
+          "text": "오늘부턴 질문 카드도 쓴다. 둘 중 하나만.",
+          "en": "From today you have question cards. One of two.",
+          "headline": "",
+          "rule": -1,
+          "on": "enter"
+        },
+        {
+          "key": "c2_enter2",
+          "speaker": "심사과장",
+          "text": "그리고 디터. 가판대 주인은 구금이다. 이유는 묻지 마.",
+          "en": "And Dieter, the kiosk man. He gets detained. Don't ask why.",
+          "headline": "",
+          "rule": -1,
+          "on": "enter"
+        },
+        {
+          "key": "c2_off",
+          "speaker": "심사과장",
+          "text": "또 녹음기를 끄는군. 기억해 두지.",
+          "en": "Switching the recorder off again. I'll remember that.",
+          "headline": "",
+          "rule": -1,
+          "on": "recorderOff"
+        }
+      ]
+    }
+  ],
+  "opening": [
+    {
+      "key": "n1",
+      "speaker": "내레이션",
+      "text": "1984년 11월 14일, 새벽 2시 13분.",
+      "en": "November fourteenth, nineteen eighty-four. Two thirteen in the morning.",
+      "headline": "",
+      "rule": -1
+    },
+    {
+      "key": "n2",
+      "speaker": "내레이션",
+      "text": "9번 게이트의 감시 카메라가 꺼졌다.",
+      "en": "The camera at Gate Nine went dark.",
+      "headline": "",
+      "rule": -1
+    },
+    {
+      "key": "n3",
+      "speaker": "내레이션",
+      "text": "그리고 7분 동안, 문이 열려 있었다. 그 사이 214명이 넘어왔다.",
+      "en": "For seven minutes, the gate stood open. Two hundred and fourteen people crossed over.",
+      "headline": "",
+      "rule": -1
+    },
+    {
+      "key": "n4",
+      "speaker": "내레이션",
+      "text": "같은 밤, 통상위원 발레크가 죽었다.",
+      "en": "That same night, Trade Commissioner Valek was dead.",
+      "headline": "",
+      "rule": -1
+    },
+    {
+      "key": "n5",
+      "speaker": "내레이션",
+      "text": "누군가 그 문을 열었다. 그게 누군지 가려내는 게, 이제 당신의 일이다.",
+      "en": "Someone opened that gate. Finding out who... is now your job.",
+      "headline": "",
+      "rule": -1
+    }
+  ]
+}

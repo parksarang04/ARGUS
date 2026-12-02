@@ -1,0 +1,636 @@
+{
+  "model": "eleven_v3",
+  "format": "wav_24000",
+  "lines": [
+    {
+      "id": "narrator",
+      "key": "n1",
+      "text": "[serious] [slowly] November fourteenth, nineteen eighty-four. Two thirteen in the morning."
+    },
+    {
+      "id": "narrator",
+      "key": "n2",
+      "text": "[serious] [slowly] The camera at Gate Nine went dark."
+    },
+    {
+      "id": "narrator",
+      "key": "n3",
+      "text": "[serious] [slowly] For seven minutes, the gate stood open. Two hundred and fourteen people crossed over."
+    },
+    {
+      "id": "narrator",
+      "key": "n4",
+      "text": "[serious] [slowly] That same night, Trade Commissioner Valek was dead."
+    },
+    {
+      "id": "narrator",
+      "key": "n5",
+      "text": "[serious] [slowly] Someone opened that gate. Finding out who... is now your job."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_enter",
+      "text": "[stern] Your first one. Start the recorder. Hit record."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_rec1",
+      "text": "[stern] Now shake her, one line at a time. Go through the statements and press."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_rec2",
+      "text": "[stern] Look at her face. Breathing hard? Frightened ones crack with kindness. The defiant ones, you lean on."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_defl",
+      "text": "[stern] It's not working. Change your approach."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_reveal",
+      "text": "[stern] There it is. Shake them, and words slip out."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_desk",
+      "text": "[stern] Now the papers. Find where the statement and the record clash, and object."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_break",
+      "text": "[stern] She's cracking. It's not over. Listen to what she says now."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_final",
+      "text": "[stern] Once you've got everything, stamp it. Press and hold."
+    },
+    {
+      "id": "supervisor",
+      "key": "c1_off",
+      "text": "[stern] Recorder's off. It won't be on the record... but the inspectors always know."
+    },
+    {
+      "id": "anel",
+      "key": "deflect",
+      "text": "[anxious] [breathing heavily] [defensive] I don't know... Please stop looking at me like that."
+    },
+    {
+      "id": "anel",
+      "key": "s1",
+      "text": "[calm] I was delivering bread before dawn. That's why I was on the gate road."
+    },
+    {
+      "id": "anel",
+      "key": "x_s1",
+      "text": "[hesitant] [under pressure] Same road every day. From Ostgard Bakery up past the north post."
+    },
+    {
+      "id": "anel",
+      "key": "s2",
+      "text": "[hesitant] My pass is valid until the end of the month. Go ahead, check it."
+    },
+    {
+      "id": "anel",
+      "key": "r_s2",
+      "text": "[quietly] [caught off guard] I... I didn't know it had expired. Really. If I can't do the morning delivery, I'll lose my job."
+    },
+    {
+      "id": "anel",
+      "key": "x_s2",
+      "text": "[hesitant] [under pressure] ...The owner said he'd renew it next week."
+    },
+    {
+      "id": "anel",
+      "key": "s3",
+      "text": "[calm] I live on Lenner Street. I walk to the shop."
+    },
+    {
+      "id": "anel",
+      "key": "x_s3",
+      "text": "[nervous] [under pressure] I walk to the shop... except that day."
+    },
+    {
+      "id": "anel",
+      "key": "h1",
+      "text": "[nervous] That day... I carried something besides bread. An envelope."
+    },
+    {
+      "id": "anel",
+      "key": "x_h1",
+      "text": "[nervous] [swallows] [under pressure] I don't know who gave it to me. I was just told to leave it by the gate."
+    },
+    {
+      "id": "anel",
+      "key": "t1",
+      "text": "[hesitant] There was no checkpoint. Nobody was at the gate at that hour."
+    },
+    {
+      "id": "anel",
+      "key": "r_t1",
+      "text": "[quietly] [caught off guard] ...There was. One guard. He waved me through. Told me not to look at the gate."
+    },
+    {
+      "id": "anel",
+      "key": "x_t1",
+      "text": "[anxious] [breathing heavily] [under pressure] It's true. There was nobody... nobody there."
+    },
+    {
+      "id": "anel",
+      "key": "t2",
+      "text": "[tense] I just left the envelope there. I never opened it."
+    },
+    {
+      "id": "anel",
+      "key": "x_t2",
+      "text": "[nervous] [swallows] [under pressure] ...It was thick. Like a stack of paper. Documents, maybe."
+    },
+    {
+      "id": "anel",
+      "key": "wrong",
+      "text": "[nervous] [confused] What? But that's true."
+    },
+    {
+      "id": "anel",
+      "key": "p",
+      "text": "[nervous] [after a long pause] Why are you looking at me like that... The bread's getting cold."
+    },
+    {
+      "id": "magda",
+      "key": "deflect",
+      "text": "[defiant] [defensive] I've said everything I have to say."
+    },
+    {
+      "id": "magda",
+      "key": "s1",
+      "text": "[defiant] Yes, I sent the letter. I had no reason to hide it."
+    },
+    {
+      "id": "magda",
+      "key": "x_s1",
+      "text": "[defiant] [under pressure] One letter. To my sister. That's all."
+    },
+    {
+      "id": "magda",
+      "key": "s2",
+      "text": "[calm] That night I closed the canteen and went straight home."
+    },
+    {
+      "id": "magda",
+      "key": "x_s2",
+      "text": "[calm] [under pressure] Closed up, turned off the lights, went home. Same as every night."
+    },
+    {
+      "id": "magda",
+      "key": "s3",
+      "text": "[tense] I only wrote to say hello. Truly."
+    },
+    {
+      "id": "magda",
+      "key": "x_s3",
+      "text": "[tense] [under pressure] ...My sister is ill. They say there's no medicine over there."
+    },
+    {
+      "id": "magda",
+      "key": "wrong",
+      "text": "[defiant] [confused] It's exactly what your papers say."
+    },
+    {
+      "id": "magda",
+      "key": "p",
+      "text": "[defiant] [after a long pause] Is one letter really such a crime?"
+    },
+    {
+      "id": "jonas",
+      "key": "deflect",
+      "text": "[defiant] [defensive] A driver doesn't look at faces."
+    },
+    {
+      "id": "jonas",
+      "key": "s1",
+      "text": "[calm] Around two forty I picked up a passenger at the gate."
+    },
+    {
+      "id": "jonas",
+      "key": "x_s1",
+      "text": "[calm] [under pressure] If there's a fare at that hour, you take it. It's a living."
+    },
+    {
+      "id": "jonas",
+      "key": "s2",
+      "text": "[calm] The car is mine. K four four one eight. Check it."
+    },
+    {
+      "id": "jonas",
+      "key": "x_s2",
+      "text": "[defiant] [under pressure] Look at the plate. It's my car."
+    },
+    {
+      "id": "jonas",
+      "key": "s3",
+      "text": "[nervous] I don't remember his face. He had his hat pulled down."
+    },
+    {
+      "id": "jonas",
+      "key": "x_s3",
+      "text": "[nervous] [under pressure] He was tall. That's all I know."
+    },
+    {
+      "id": "jonas",
+      "key": "wrong",
+      "text": "[defiant] [confused] Look at the record. It's all there."
+    },
+    {
+      "id": "jonas",
+      "key": "p",
+      "text": "[hesitant] [after a long pause] I just drive. If I remembered every face, I'd go out of business."
+    },
+    {
+      "id": "liese",
+      "key": "deflect",
+      "text": "[defiant] [defensive] Looking at me like that won't work."
+    },
+    {
+      "id": "liese",
+      "key": "s1",
+      "text": "[defiant] I was on the day shift that week. I slept in the dormitory at night."
+    },
+    {
+      "id": "liese",
+      "key": "r_s1",
+      "text": "[restless] [caught off guard] ...Fine. It was the night shift. The foreman asked me to swap. Is that a crime?"
+    },
+    {
+      "id": "liese",
+      "key": "x_s1",
+      "text": "[defiant] [under pressure] I said day shift. Go ask the foreman."
+    },
+    {
+      "id": "liese",
+      "key": "s2",
+      "text": "[restless] It's a forty minute walk from the factory to the gate. I had no reason to go."
+    },
+    {
+      "id": "liese",
+      "key": "x_s2",
+      "text": "[hesitant] [under pressure] I had no reason to... If it weren't for my sister."
+    },
+    {
+      "id": "liese",
+      "key": "h1",
+      "text": "[quietly] That night my little sister at the dorm was burning with fever. I went out to find medicine."
+    },
+    {
+      "id": "liese",
+      "key": "x_h1",
+      "text": "[hesitant] [under pressure] Every pharmacy was closed. So I... went further."
+    },
+    {
+      "id": "liese",
+      "key": "t1",
+      "text": "[defiant] I bought the medicine at a pharmacy in town. I never went near the gate."
+    },
+    {
+      "id": "liese",
+      "key": "r_t1",
+      "text": "[anxious] [breathing heavily] [caught off guard] ...The gate was open. People were pouring through. I just took the medicine and ran. I swear."
+    },
+    {
+      "id": "liese",
+      "key": "x_t1",
+      "text": "[restless] [under pressure] In town, I said. How many times do I have to tell you?"
+    },
+    {
+      "id": "liese",
+      "key": "t2",
+      "text": "[hesitant] I didn't see anyone there."
+    },
+    {
+      "id": "liese",
+      "key": "x_t2",
+      "text": "[quietly] [under pressure] ...One medic. A young woman. She gave me the medicine without asking anything."
+    },
+    {
+      "id": "liese",
+      "key": "wrong",
+      "text": "[defiant] [confused] What are you trying to pin on me?"
+    },
+    {
+      "id": "liese",
+      "key": "p",
+      "text": "[tense] [after a long pause] ...The rotas change all the time. Everyone knows that."
+    },
+    {
+      "id": "kai",
+      "key": "deflect",
+      "text": "[nervous] [defensive] ...I don't know. I really don't."
+    },
+    {
+      "id": "kai",
+      "key": "s1",
+      "text": "[nervous] This book came out last month. A friend gave it to me."
+    },
+    {
+      "id": "kai",
+      "key": "r_s1",
+      "text": "[tense] [caught off guard] ...It was my father's. They told me to throw it away. I couldn't."
+    },
+    {
+      "id": "kai",
+      "key": "x_s1",
+      "text": "[nervous] [under pressure] My friend... gave it to me as a present. I thought it was new."
+    },
+    {
+      "id": "kai",
+      "key": "s2",
+      "text": "[defiant] I learn the Rotan language at school. That's not illegal."
+    },
+    {
+      "id": "kai",
+      "key": "x_s2",
+      "text": "[quietly] [under pressure] It's on the exam. Our teacher told us to read it."
+    },
+    {
+      "id": "kai",
+      "key": "wrong",
+      "text": "[defiant] [confused] What does that have to do with anything?"
+    },
+    {
+      "id": "kai",
+      "key": "p",
+      "text": "[quietly] [after a long pause] Poems are just poems. There are no borders in them."
+    },
+    {
+      "id": "supervisor",
+      "key": "c2_enter1",
+      "text": "[stern] From today you have question cards. One of two."
+    },
+    {
+      "id": "supervisor",
+      "key": "c2_enter2",
+      "text": "[stern] And Dieter, the kiosk man. He gets detained. Don't ask why."
+    },
+    {
+      "id": "supervisor",
+      "key": "c2_off",
+      "text": "[stern] Switching the recorder off again. I'll remember that."
+    },
+    {
+      "id": "helga",
+      "key": "deflect",
+      "text": "[quietly] [defensive] Young man, there's no need to shout at me."
+    },
+    {
+      "id": "helga",
+      "key": "s1",
+      "text": "[nervous] My number is K four four zero, one one nine two. I've known it all my life."
+    },
+    {
+      "id": "helga",
+      "key": "r_s1",
+      "text": "[hesitant] [caught off guard] Oh dear... was it zero four four? Numbers flip around when you get old."
+    },
+    {
+      "id": "helga",
+      "key": "x_s1",
+      "text": "[defiant] [under pressure] Forty years at the post office. I don't get numbers wrong."
+    },
+    {
+      "id": "helga",
+      "key": "s2",
+      "text": "[defiant] From my window I saw a guard pull the lever by the gate."
+    },
+    {
+      "id": "helga",
+      "key": "x_s2",
+      "text": "[hesitant] [under pressure] It was dark, but I saw it. A uniform. He wore a cap."
+    },
+    {
+      "id": "helga",
+      "key": "wrong",
+      "text": "[defiant] [confused] Young man, I'm telling you I saw it."
+    },
+    {
+      "id": "helga",
+      "key": "q0",
+      "text": "[defiant] It was dark. But he was young. He'd taken his cap off."
+    },
+    {
+      "id": "helga",
+      "key": "q1",
+      "text": "[calm] It was time for my husband's medicine. Every night at two."
+    },
+    {
+      "id": "helga",
+      "key": "p",
+      "text": "[defiant] [after a long pause] At my age, numbers get muddled. But I know what I saw."
+    },
+    {
+      "id": "orson",
+      "key": "deflect",
+      "text": "[hesitant] [defensive] It's all in the report."
+    },
+    {
+      "id": "orson",
+      "key": "s1",
+      "text": "[quietly] I did not open the gate."
+    },
+    {
+      "id": "orson",
+      "key": "x_s1",
+      "text": "[quietly] [under pressure] ...No one opens that gate without orders."
+    },
+    {
+      "id": "orson",
+      "key": "s2",
+      "text": "[nervous] [swallows] At that time I was on patrol."
+    },
+    {
+      "id": "orson",
+      "key": "r_s2",
+      "text": "[hesitant] [caught off guard] ...It wasn't a patrol. It's true I wasn't at my post."
+    },
+    {
+      "id": "orson",
+      "key": "x_s2",
+      "text": "[nervous] [swallows] [under pressure] The patrol route... changes every time."
+    },
+    {
+      "id": "orson",
+      "key": "s3",
+      "text": "[hesitant] When the power went out, I went straight back to my post."
+    },
+    {
+      "id": "orson",
+      "key": "x_s3",
+      "text": "[hesitant] [under pressure] When the lights went out, I stayed at the post until they came back."
+    },
+    {
+      "id": "orson",
+      "key": "wrong",
+      "text": "[quietly] [confused] ..."
+    },
+    {
+      "id": "orson",
+      "key": "q0",
+      "text": "[quietly] ...I was by the gate. People were pushing. Children were being crushed."
+    },
+    {
+      "id": "orson",
+      "key": "q1",
+      "text": "[hesitant] My mother is in a hospital in Rotan. The medicine money... my aunt sends it."
+    },
+    {
+      "id": "orson",
+      "key": "p",
+      "text": "[hesitant] [after a long pause] ...Stare all you like. I've got nothing to say."
+    },
+    {
+      "id": "dieter",
+      "key": "deflect",
+      "text": "[restless] [defensive] So? What do you want from me?"
+    },
+    {
+      "id": "dieter",
+      "key": "s1",
+      "text": "[defiant] I wasn't at the kiosk that night. I'd closed hours before."
+    },
+    {
+      "id": "dieter",
+      "key": "x_s1",
+      "text": "[restless] [under pressure] When did I close? I don't remember. Early."
+    },
+    {
+      "id": "dieter",
+      "key": "s2",
+      "text": "[calm] The next morning every paper was taken away. I didn't sell a single one."
+    },
+    {
+      "id": "dieter",
+      "key": "x_s2",
+      "text": "[defiant] [under pressure] Everyone knows who took them."
+    },
+    {
+      "id": "dieter",
+      "key": "wrong",
+      "text": "[nervous] [confused] I really don't know anything."
+    },
+    {
+      "id": "dieter",
+      "key": "q0",
+      "text": "[calm] The guards. They buy cigarettes. One young one always talks about his mother."
+    },
+    {
+      "id": "dieter",
+      "key": "q1",
+      "text": "[nervous] A black car. No plates."
+    },
+    {
+      "id": "dieter",
+      "key": "p",
+      "text": "[restless] [after a long pause] I know what they told you upstairs. All I did was sell newspapers."
+    },
+    {
+      "id": "petro",
+      "key": "deflect",
+      "text": "[nervous] [swallows] [defensive] I'm... I'm just a technician."
+    },
+    {
+      "id": "petro",
+      "key": "s1",
+      "text": "[nervous] [swallows] I never went into the control room. I was at the substation."
+    },
+    {
+      "id": "petro",
+      "key": "r_s1",
+      "text": "[quietly] [caught off guard] ...I was in the control room. I only did what I was told."
+    },
+    {
+      "id": "petro",
+      "key": "x_s1",
+      "text": "[nervous] [swallows] [under pressure] My name should be in the substation log... probably."
+    },
+    {
+      "id": "petro",
+      "key": "s2",
+      "text": "[tense] The blackout was old equipment. I reported it again and again."
+    },
+    {
+      "id": "petro",
+      "key": "x_s2",
+      "text": "[tense] [under pressure] I have copies of the reports. Nobody ever read them."
+    },
+    {
+      "id": "petro",
+      "key": "wrong",
+      "text": "[defiant] [confused] Do you have proof?"
+    },
+    {
+      "id": "petro",
+      "key": "q0",
+      "text": "[nervous] [swallows] There was an order. On paper. The signature was... the captain's."
+    },
+    {
+      "id": "petro",
+      "key": "q1",
+      "text": "[tense] So I did what I was told. If they fire me again, I'm finished."
+    },
+    {
+      "id": "petro",
+      "key": "p",
+      "text": "[nervous] [swallows] [after a long pause] I reported that equipment, again and again. It's all in the paperwork."
+    },
+    {
+      "id": "mia",
+      "key": "deflect",
+      "text": "[quietly] [defensive] That won't change anything."
+    },
+    {
+      "id": "mia",
+      "key": "s1",
+      "text": "[hesitant] I gave painkillers from the clinic to the injured."
+    },
+    {
+      "id": "mia",
+      "key": "r_s1",
+      "text": "[anxious] [breathing heavily] [caught off guard] ...They weren't from the clinic. I bought them myself. Of course there's no record."
+    },
+    {
+      "id": "mia",
+      "key": "x_s1",
+      "text": "[defiant] [under pressure] Someone's bleeding, and you check the paperwork first?"
+    },
+    {
+      "id": "mia",
+      "key": "s2",
+      "text": "[defiant] There were so many children among the people who came across."
+    },
+    {
+      "id": "mia",
+      "key": "x_s2",
+      "text": "[quietly] [under pressure] Some of them were barefoot. In November."
+    },
+    {
+      "id": "mia",
+      "key": "wrong",
+      "text": "[defiant] [confused] I saw that with my own eyes."
+    },
+    {
+      "id": "mia",
+      "key": "q0",
+      "text": "[hesitant] ...I bought them with my own wages. I never touched the clinic's."
+    },
+    {
+      "id": "mia",
+      "key": "q1",
+      "text": "[defiant] One. His palms were torn up, like he'd been gripping a steel bar for a long time."
+    },
+    {
+      "id": "mia",
+      "key": "p",
+      "text": "[defiant] [after a long pause] The children were crying. Would you have just stood there and watched?"
+    }
+  ]
+}
