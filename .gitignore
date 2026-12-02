@@ -136,3 +136,6 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 개인 API 키 (ElevenLabs 등) - 절대 커밋 금지
+/[Uu]serSecrets/
